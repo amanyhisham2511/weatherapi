@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather API</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet"> -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+ <nav class="navbar navbar-expand-lg  text-white">
+    <div class="container">
+      <a class="navbar-brand  text-white      " href="#">
+      
+        <div class="title   d-flex justify-content-center ">
+            <img src="images/logo@2x.png" alt="logo of weather" width="64" height="38">
+
+          <h1 class="h3">Wrather</h1>
+        </div>
+
+        <h2 class=" h6"> tagline goes here      </h2>
+      </a>
+      <button class="navbar-toggler" type="button" id="searche" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active   text-white " id="Home"   aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#" id="News">News</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link    text-white  " href="#" id=" LiveCameras     ">LiveCameras</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link    text-white  " href="#" id=" Photos     ">Photos</a>
+              </li>
+
+             <li class="nav-item">
+            <a class="nav-link  text-white  " href="#" id="  Contact       ">Contact</a>
+            </li>
+         
+        </ul>
+      </div>
+
+    </div>
+
+
+  </nav>
+
+
+
+<div class="my-img">
+      <div class="app-container ">
+    <div class="px-3  py-5 container  text-center "> 
+      <input type="text"  placeholder="Find Your Location" id="search"    class="w-100 mx-auto rounded-5  py-3  px-4  mb-5  text-white">
+    </div>
+     <div class="row">
+      <div class="col-md-4">
+        <div class="item">
+
+        </div>
+      </div>
+     </div>
+  </div>
+   
+    </div> 
+
+
+
+      <!-- rows -->
+
+      <div class="row  g-0 container  mx-auto  ">
+
+
+        <div class="col-md-4 bg-black m-0 rounded-4">
+
+          <div class="d-flex justify-content-between py-2 px-3 text-light rounded-start" id="today-date"  >
+
+            <p class="my-auto"  id="today-date-day-name"></p>
+            <span>
+              <span id="today-date-day-number" class="my-auto"></span>
+              <span  id="today-date-month" class="my-auto" ></span>
+            </span>
+
+          </div>
+
+          <div class="item-content  text-start px-3  py-3  pt-5  text-light         "            id="today"   >
+
+            <p  class="fs-2  text-capitalize"  id="today-location"></p>
+
+            <div class="d-flex  justify-content-between align-items-center">
+
+              <span class="fs-1  fw-bolder">
+
+                <span id="today-temp"></span>
+                <span><sup>o</sup>c</span>
+
+                  </span>
+
+
+                  <br>
+             <img src="./images/113.png" class="w-25" id="today-condition-img" alt="">
+
+
+            </div>
+
+            <p class="fs-6 text-blue"  id="today-condition-text">          sunny     </p>
+          </div>
+
+          <div class="item-footer d-flex  text-light p-3 ">
+            <div class="d-flex me-3 ">
+              <img src="images/icon-umberella.png" class="footer-icons me-2" alt="">
+
+              <p id="humidity">20</p>
+
+            </div>
+
+               <div class="d-flex me-3 ">
+              <img src="images/icon-wind.png " class="footer-icons me-2" alt="">
+
+              <p id="wind">30 km/h</p>
+
+            </div>
+
+               <div class="d-flex  ">
+              <img src="images/icon-compass.png" class="footer-icons me-2" alt="">
+
+              <p id="wind-direction">NNE</p>
+
+            </div>
+
+          </div>
+
+            </div>
+
+
+<div class="item col-md-4 m-0 bg-main-color">
+
+  <div class="py-2 text-center bg-sec-color text-light" id="tomorrow-date">
+    <p class="next-day-name my-auto">Friday</p>
+  </div>
+
+  <div class="item-content text-light p-3 d-flex flex-column justify-content-center align-items-center  mt-5" id="tomorrow">
+
+    <img class="next-condition-img" src="images/113.png" alt="">
+
+    <h3>
+      <span class="next-max-temp"></span>
+      <span><sup>o</sup>c</span>
+    </h3>
+
+    <h5 class="text-muted">
+      <span class="next-min-temp">15</span>
+      <span><sup>o</sup>c</span>
+    </h5>
+
+    <p class="next-condition-text fs-6 text-primary">partly cloudy</p>
+
+  </div>
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="item col-md-4 m-0 bg-main-color">
+
+  <div class="py-2 text-center bg-sec-color text-light" id="tomorrow-date">
+    <p class="next-day-name my-auto">Friday</p>
+  </div>
+
+  <div class="item-content text-light p-3 d-flex flex-column justify-content-center align-items-center  mt-5" id="tomorrow">
+
+    <img class="next-condition-img" src="images/113.png" alt="">
+
+    <h3>
+      <span class="next-max-temp"></span>
+      <span><sup>o</sup>c</span>
+    </h3>
+
+    <h5 class="text-muted">
+      <span class="next-min-temp">15</span>
+      <span><sup>o</sup>c</span>
+    </h5>
+
+    <p class="next-condition-text fs-6 text-primary">partly cloudy</p>
+
+  </div>
+
+</div>
+
+
+
+
+
+
+
+      </div>
+
+
+   <div class="container">
+  <div class="d-flex justify-content-between my-5">
+    <div class="input-group w-50">
+      <input 
+        type="text"  
+        placeholder="Enter your email to subscribe"   
+        class="form-control rounded-start-pill py-3 px-4"
+      >
+      <button 
+        type="submit" 
+        class="btn sec-color text-white rounded-end-pill px-4"
+      >
+        Subscribe
+      </button>
+    </div>
+
+     <div class="social-icons  text-white">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+    <a href="#"><i class="fab fa-google-plus-g"></i></a>
+    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+  </div>
+  </div>
+
+
+  <p class="text-white">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+
+<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/index.js"></script>
+
+</body> 
+</html>
